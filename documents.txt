@@ -1,0 +1,20 @@
+0|C++ Basics|C++ is a fast programming language. It is widely used for system programming and game development.|programming|2024-01-10
+1|Algorithms|Algorithms and data structures are fundamental in computer science and programming.|computer_science|2024-02-01
+2|Databases|SQL and database management systems are essential for storing and retrieving data efficiently.|databases|2024-03-15
+3|Advanced C++|Advanced C++ topics include memory management, pointers, and templates.|programming|2024-04-01
+4|Python Basics|Python is an interpreted, high-level programming language with dynamic semantics.|programming|2024-01-20
+5|Machine Learning|Machine learning algorithms can learn from data and make predictions.|ai|2024-03-10
+6|Operating Systems|Operating systems manage hardware and software resources on computers.|computer_science|2024-02-15
+7|Networking|Computer networking involves connecting devices and sharing data between them.|computer_science|2024-03-05
+8|Web Development|HTML, CSS, and JavaScript are core technologies for building web applications.|web|2024-01-25
+9|Data Science|Data science involves statistics, data analysis, and machine learning techniques.|data|2024-04-05
+10|C++ Templates|C++ templates allow generic programming and code reuse.|programming|2024-05-01
+11|C++ STL|The Standard Template Library (STL) provides common data structures and algorithms.|programming|2024-05-10
+12|Artificial Intelligence|Artificial intelligence is the simulation of human intelligence in machines.|ai|2024-06-01
+13|Cybersecurity|Cybersecurity involves protecting systems, networks, and data from attacks.|security|2024-05-15
+14|Cloud Computing|Cloud computing allows on-demand access to computing resources over the internet.|cloud|2024-04-20
+15|Big Data|Big data technologies handle extremely large datasets for analysis and processing.|data|2024-05-25
+16|Java Basics|Java is a widely-used, object-oriented programming language.|programming|2024-02-10
+17|Rust Programming|Rust is a systems programming language focused on safety and performance.|programming|2024-06-05
+18|Front-end Frameworks|React, Angular, and Vue are popular frameworks for building front-end applications.|web|2024-03-22
+19|Back-end Development|Node.js, Django, and Flask are commonly used for server-side development.|web|2024-04-12
