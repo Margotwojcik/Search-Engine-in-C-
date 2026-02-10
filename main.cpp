@@ -64,7 +64,7 @@ string highlightWords(const string& snippet, const vector<string>& words) {
     }
     return highlighted;
 }
-
+//
 // Extract snippet around first occurrence of any query word
 string getSnippet(const string& content, const vector<string>& words, size_t maxLength = 80) {
     string lowerContent = toLower(content);
